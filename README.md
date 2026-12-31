@@ -1,4 +1,4 @@
-# VARC: Vacuum Archive v1
+# VARC: Vacuum ARChive v1
 
 ### **A zero-dependency, single-file compression and archival engine in C that out-decompresses GZIP by ~5.1 MB and outruns Zstd -19 on compression and decompression speed, on the Silesia corpus, all in ~2000 lines.**
 
