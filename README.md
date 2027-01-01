@@ -2,7 +2,7 @@
 
 ### **A zero-dependency, single-file compression and archival engine in C that out-decompresses GZIP by ~5.17 MB and outruns Zstd -19 on compression and decompression speed, on the Silesia corpus, all in ~2000 lines.**
 
-**VARC** packs files, directories, symlinks, and special nodes cleanly inside one self-contained C file (`varc.c`, **1,989 lines**) with zero external libraries. It pairs **2 MB blocks**, **deep LZ77 search with repeat offsets**, **canonical Huffman coding**, **multi-threaded compression with ordered block writing**, **multi-threaded decompression with ordered block consumption**, **CRC32 block integrity verification**, and **path/symlink safety hardening**; built for high compression ratios and blasting decompression throughput out the roof.
+**VARC** packs files, directories, symlinks, and special nodes cleanly, all inside one self-contained C file (`varc.c`, **1,989 lines**) with zero external libraries. It pairs **2 MB blocks**, **deep LZ77 search with repeat offsets**, **canonical Huffman coding**, **multi-threaded compression with ordered block writing**, **multi-threaded decompression with ordered block consumption**, **CRC32 block integrity verification**, and **path/symlink safety hardening**; built for high compression ratios and blasting decompression throughput out the roof.
 
 ---
 
